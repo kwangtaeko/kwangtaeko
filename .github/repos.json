@@ -27,9 +27,9 @@
   ],
   "private": [
     {
-      "title": "TG Platform",
-      "repos": ["tg-platform", "tg-contract", "tgs"],
-      "desc": ["The backend standard every TG repo follows.", "RFC 9457 error contract · traceId logs in a single starter."],
+      "title": "TGX-Spring",
+      "repos": ["tgx-spring", "tgx-platform", "tgx-contract"],
+      "desc": ["The common backend every TGX service builds on.", "RFC 9457 error contract · traceId logs in a single starter."],
       "stack": ["Spring Boot", "RFC 9457", "ADR ×5"]
     },
     {
@@ -39,8 +39,8 @@
       "stack": ["FastAPI", "LangGraph", "OpenTelemetry"]
     },
     {
-      "title": "TG-Nova",
-      "repos": ["TG-Nova"],
+      "title": "TGX-Nova",
+      "repos": ["tgx-nova"],
       "desc": ["A fintech backend — transfer, pay and invest on one ledger.", "Balances are never stored — always derived from the ledger."],
       "stack": ["Kotlin", "Spring Boot", "jOOQ"]
     },
@@ -57,9 +57,9 @@
       "stack": ["Next.js", "Cloudflare Workers", "Neon"]
     },
     {
-      "title": "TG Launcher",
+      "title": "TGX-Launcher",
       "repos": ["tg-launcher"],
-      "desc": ["The single door into every deployed TG site.", "Google account + TOTP two-step auth, then SSO."],
+      "desc": ["The single door into every deployed TGX site.", "Google account + TOTP two-step auth, then SSO."],
       "stack": ["Next.js 16", "Auth.js", "TOTP"]
     }
   ],
