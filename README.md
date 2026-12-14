@@ -34,10 +34,10 @@
 <img width="100%" src="https://raw.githubusercontent.com/kwangtaeko/kwangtaeko/main/assets/section-private.svg?v=583cd3e7" alt="built in private — code stays home" />
 
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/kwangtaeko/kwangtaeko/main/assets/cards-private.svg?v=5acf0a79" alt="built in private — TGX-Spring, TGX Agent Chatbot, TGX-Nova, Sijang Market, NeoMusiq, TGX-Launcher" />
+  <img width="100%" src="https://raw.githubusercontent.com/kwangtaeko/kwangtaeko/main/assets/cards-private.svg?v=1e2bdc52" alt="built in private — TGX-Harness, TGX Agent Chatbot, TGX-Nova, Sijang Market, NeoMusiq, TGX-Launcher" />
 </p>
 
-<p align="center"><sub>+12 more in private · architecture and design decisions at <a href="https://tonygwangsk.dev">tonygwangsk.dev</a></sub></p>
+<p align="center"><sub>+32 more in private · architecture and design decisions at <a href="https://tonygwangsk.dev">tonygwangsk.dev</a></sub></p>
 
 <p align="center">
   <a href="https://tonygwangsk.dev"><img height="34" src="https://raw.githubusercontent.com/kwangtaeko/kwangtaeko/main/assets/portfolio.svg?v=ac4634a8" alt="portfolio — tonygwangsk.dev" /></a>
@@ -48,13 +48,13 @@
 <img width="100%" src="https://raw.githubusercontent.com/kwangtaeko/kwangtaeko/main/assets/section-graph.svg?v=7e6b280d" alt="commits — private ones included" />
 
 <p align="center">
-  <img height="170" src="https://raw.githubusercontent.com/kwangtaeko/kwangtaeko/main/assets/stat-tiles.svg?v=fe744d6b" alt="TGX stats" />
+  <img height="170" src="https://raw.githubusercontent.com/kwangtaeko/kwangtaeko/main/assets/stat-tiles.svg?v=b469bc42" alt="TGX stats" />
   <img height="170" src="https://raw.githubusercontent.com/kwangtaeko/kwangtaeko/main/assets/streak.svg?v=def8e0e3" alt="streak" />
 </p>
 
 <img width="100%" src="https://raw.githubusercontent.com/kwangtaeko/kwangtaeko/main/assets/activity.svg?v=98f23f07" alt="contributions in the last 31 days" />
 
-<img width="100%" src="https://raw.githubusercontent.com/kwangtaeko/kwangtaeko/main/assets/languages.svg?v=db5a10c2" alt="languages across the private cards" />
+<img width="100%" src="https://raw.githubusercontent.com/kwangtaeko/kwangtaeko/main/assets/languages.svg?v=baf70e30" alt="languages across the private cards" />
 
 <img width="100%" src="https://raw.githubusercontent.com/kwangtaeko/kwangtaeko/main/assets/weekday.svg?v=77c63364" alt="contributions by weekday over the last year" />
 
