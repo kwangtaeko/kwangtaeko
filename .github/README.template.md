@@ -41,7 +41,7 @@
 <img width="100%" src="{{asset:section-private.svg}}" alt="built in private — code stays home" />
 
 <p align="center">
-  <img width="100%" src="{{asset:cards-private.svg}}" alt="built in private — TGX-Spring, TGX Agent Chatbot, TGX-Nova, Sijang Market, NeoMusiq, TGX-Launcher" />
+  <img width="100%" src="{{asset:cards-private.svg}}" alt="built in private — TGX-Harness, TGX Agent Chatbot, TGX-Nova, Sijang Market, NeoMusiq, TGX-Launcher" />
 </p>
 
 <p align="center"><sub>+{{MORE}} more in private · architecture and design decisions at <a href="https://tonygwangsk.dev">tonygwangsk.dev</a></sub></p>

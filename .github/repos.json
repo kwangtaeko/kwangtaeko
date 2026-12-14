@@ -27,10 +27,10 @@
   ],
   "private": [
     {
-      "title": "TGX-Spring",
-      "repos": ["tgx-spring", "tgx-platform", "tgx-contract"],
-      "desc": ["The common backend every TGX service builds on.", "RFC 9457 error contract · traceId logs in a single starter."],
-      "stack": ["Spring Boot", "RFC 9457", "ADR ×5"]
+      "title": "TGX-Harness",
+      "repos": ["tgx-harness"],
+      "desc": ["A global harness that enforces agent rules as code.", "Hooks block secrets, weakened tests and unproven \"done\"."],
+      "stack": ["Claude Code", "Codex", "Hooks"]
     },
     {
       "title": "TGX Agent Chatbot",
@@ -63,5 +63,5 @@
       "stack": ["Next.js 16", "Auth.js", "TOTP"]
     }
   ],
-  "more_private": 12
+  "more_private": 32
 }
